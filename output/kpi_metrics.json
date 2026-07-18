@@ -1,0 +1,57 @@
+{
+  "order_metrics": {
+    "total_orders": 200,
+    "total_order_value": 1870455.7199999997,
+    "avg_order_value": 9352.278599999998,
+    "median_order_value": 7450.04,
+    "min_order_value": 272.85999999999996,
+    "max_order_value": 28348.300000000003,
+    "unique_customers": 20,
+    "unique_skus": 10,
+    "orders_per_customer": 10.0
+  },
+  "fulfillment_metrics": {
+    "on_time_delivery_rate": 66.5,
+    "late_delivery_rate": 24.0,
+    "pending_rate": 9.5,
+    "shipment_rate": 100.0,
+    "avg_shipments_per_order": 1.0
+  },
+  "financial_metrics": {
+    "total_invoiced_amount": 1870669.67,
+    "invoicing_rate": 100.0,
+    "avg_invoice_amount": 9353.34835,
+    "total_amount_variance": 213.95000000003074,
+    "avg_amount_variance_pct": 0.07780000000000001,
+    "variance_rate": 37.5
+  },
+  "quality_metrics": {
+    "issue_rate": 77.0,
+    "quantity_variance_rate": 22.5,
+    "avg_quantity_variance": -0.65,
+    "discrepancy_rate": 35.5,
+    "perfect_order_rate": 23.0
+  },
+  "timeline_metrics": {
+    "orders_acknowledged": 0,
+    "acknowledgement_rate": 0.0,
+    "avg_days_to_acknowledge": 0,
+    "median_days_to_acknowledge": 0,
+    "avg_days_to_ship": 4.23,
+    "median_days_to_ship": 4.0,
+    "orders_acknowledged_same_day": 0,
+    "orders_shipped_within_7_days": 200,
+    "orders_shipped_within_14_days": 200
+  },
+  "carrier_metrics": {
+    "unique_carriers": 5,
+    "carrier_data": "[{'Carrier': 'BlueDart', 'Total_Shipments': 46, 'Delivered': 34, 'Total_Quantity': 4709, 'Delivery_Rate': 73.91}, {'Carrier': 'DHL', 'Total_Shipments': 41, 'Delivered': 29, 'Total_Quantity': 3921, 'Delivery_Rate': 70.73}, {'Carrier': 'Delhivery', 'Total_Shipments': 43, 'Delivered': 27, 'Total_Quantity': 4625, 'Delivery_Rate': 62.79}, {'Carrier': 'FedEx', 'Total_Shipments': 31, 'Delivered': 16, 'Total_Quantity': 2958, 'Delivery_Rate': 51.61}, {'Carrier': 'UPS', 'Total_Shipments': 39, 'Delivered': 27, 'Total_Quantity': 4579, 'Delivery_Rate': 69.23}]"
+  },
+  "customer_metrics": {
+    "total_customers": 20,
+    "avg_orders_per_customer": 10.0,
+    "avg_customer_spend": 93522.786,
+    "top_customers_by_spend": "[{'Customer_ID': 'CUST015', 'Order_Count': 13, 'Total_Spend': 182264.22999999998, 'On_Time_Orders': 9, 'On_Time_Rate': 69.23}, {'Customer_ID': 'CUST018', 'Order_Count': 19, 'Total_Spend': 163728.51, 'On_Time_Orders': 15, 'On_Time_Rate': 78.95}, {'Customer_ID': 'CUST009', 'Order_Count': 17, 'Total_Spend': 162303.24, 'On_Time_Orders': 12, 'On_Time_Rate': 70.59}, {'Customer_ID': 'CUST008', 'Order_Count': 15, 'Total_Spend': 137045.7, 'On_Time_Orders': 8, 'On_Time_Rate': 53.33}, {'Customer_ID': 'CUST014', 'Order_Count': 12, 'Total_Spend': 134170.73, 'On_Time_Orders': 6, 'On_Time_Rate': 50.0}]",
+    "most_frequent_customers": "[{'Customer_ID': 'CUST018', 'Order_Count': 19, 'Total_Spend': 163728.51, 'On_Time_Orders': 15, 'On_Time_Rate': 78.95}, {'Customer_ID': 'CUST009', 'Order_Count': 17, 'Total_Spend': 162303.24, 'On_Time_Orders': 12, 'On_Time_Rate': 70.59}, {'Customer_ID': 'CUST008', 'Order_Count': 15, 'Total_Spend': 137045.7, 'On_Time_Orders': 8, 'On_Time_Rate': 53.33}, {'Customer_ID': 'CUST015', 'Order_Count': 13, 'Total_Spend': 182264.22999999998, 'On_Time_Orders': 9, 'On_Time_Rate': 69.23}, {'Customer_ID': 'CUST011', 'Order_Count': 12, 'Total_Spend': 118269.7, 'On_Time_Orders': 7, 'On_Time_Rate': 58.33}]"
+  }
+}
